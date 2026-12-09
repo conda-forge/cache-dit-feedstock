@@ -4,7 +4,7 @@
 # CACHE_DIT_BUILD_SVDQUANT=1) and not included in this noarch recipe.
 
 context:
-  version: "1.5.8"
+  version: "1.5.9"
 
 package:
   name: cache-dit
@@ -12,7 +12,7 @@ package:
 
 source:
   url: https://github.com/vipshop/cache-dit/archive/refs/tags/v${{ version }}.tar.gz
-  sha256: 921771ae013175a18d36cb3bd848d95a482b6c00d24a7225267a99c891051aca
+  sha256: cc913163424e72b219b357b2982d4ceca500b0a2f55e7212281e8a9d1b09a092
 
 build:
   number: 0
